@@ -1,0 +1,20 @@
+# Godot
+.godot/
+*.import
+*.uid
+export_presets.cfg
+
+# macOS
+.DS_Store
+
+# Dev / internal tooling — not part of the published plugin
+tools/
+docs/
+assets/
+dev/
+build/
+
+# Root demo project files
+main.gd
+main.tscn
+project.godot
